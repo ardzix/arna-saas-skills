@@ -25,6 +25,7 @@ For CI/CD, runtime configuration, agent repair or release recovery, read the [Je
 
 | Area | Read to understand | AI skill folder |
 | --- | --- | --- |
+| Product Owner: customer discovery, market research, and demand validation | [Product Discovery skill](arnatech-product-discovery/SKILL.md) | `arnatech-product-discovery` |
 | Project PIC, adaptive agent teams, seniority, ownership, and delivery | [Team PIC skill](arnatech-team-pic/SKILL.md) | `arnatech-team-pic` |
 | Cross-service architecture, tenancy, SSO, devices | [Platform contract](arnatech-platform/references/platform-contract.md) | `arnatech-platform` |
 | Backend APIs, workers, and service integration | [Service skill](arnatech-service/SKILL.md) | `arnatech-service` |
@@ -85,6 +86,9 @@ Use an explicit invocation for important work:
 ```text
 $arnatech-team-pic
 Lead this project and form an agent team sized and graded for its scope, deadline, and risk.
+
+$arnatech-product-discovery
+Validate a customer problem and recommend build, pilot, or defer before writing the PRD.
 
 $arnatech-platform
 Design the tenant and SSO contract for a new service.
